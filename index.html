@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tangkap Bintang</title>
+<meta name="description" content="Game sederhana: tangkap bintang yang jatuh, hindari meteor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <canvas id="game"></canvas>
+  <div class="overlay" id="overlay">
+    <h1 id="title">Tangkap Bintang</h1>
+    <p id="msg">Geser untuk menggerakkan keranjang. Tangkap bintang kuning, hindari meteor merah. Bintang yang terlewat mengurangi nyawa. Tekan Esc untuk jeda.</p>
+    <button id="startBtn">Main</button>
+  </div>
+</div>
+<script type="module" src="firebase-config.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
